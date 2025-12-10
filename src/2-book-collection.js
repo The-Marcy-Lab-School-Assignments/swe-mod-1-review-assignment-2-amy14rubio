@@ -1,10 +1,17 @@
 const bookInventory = {
-  "The Bluest Eye": 3,
-  "Beloved": 5,
-  "Homegoing": 2,
-  "The Vanishing Half": 4,
-  "Between the World and Me": 1
+  'The Bluest Eye': 3,
+  Beloved: 5,
+  Homegoing: 2,
+  'The Vanishing Half': 4,
+  'Between the World and Me': 1,
 };
+
+for (book of Object.keys(bookInventory)) {
+  console.log(`${book}: ${bookInventory[book]} copies available`);
+}
+
+const totalBooks = Object.values(bookInventory).reduce((sum, num) => sum + num);
+console.log(totalBooks);
 
 // Part A: Use Object.keys() and a for loop to print each book and its availability in this format:
 // "The Bluest Eye: 3 copies available"
